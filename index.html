@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>출결 신청 시스템 - 학생용</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="santa-image">
+                <img src="santa_character_1766535188899.png" alt="산타 캐릭터">
+            </div>
+            <h1>출결 신청 시스템</h1>
+            <p class="subtitle">지각, 조퇴, 결석 신청을 해주세요</p>
+        </div>
+
+        <form id="student-form">
+            <div class="form-group">
+                <label for="name">이름</label>
+                <input type="text" id="name" name="name" placeholder="홍길동" required>
+            </div>
+
+            <div class="row">
+                <div class="form-group">
+                    <label for="grade">학년</label>
+                    <select id="grade" name="grade" required>
+                        <option value="">선택</option>
+                        <option value="1">1학년</option>
+                        <option value="2">2학년</option>
+                        <option value="3">3학년</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="class">반</label>
+                    <input type="number" id="class" name="class" min="1" max="20" placeholder="1" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="number">번호</label>
+                    <input type="number" id="number" name="number" min="1" max="40" placeholder="1" required>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="type">구분</label>
+                <select id="type" name="type" required>
+                    <option value="">선택해주세요</option>
+                    <option value="late">지각</option>
+                    <option value="early">조퇴</option>
+                    <option value="absent">결석</option>
+                </select>
+            </div>
+
+            <div class="row">
+                <div class="form-group" style="grid-column: 1 / 3;">
+                    <label for="date">날짜</label>
+                    <input type="date" id="date" name="date" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="time">시간</label>
+                    <input type="time" id="time" name="time" required>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="reason">사유</label>
+                <textarea id="reason" name="reason" placeholder="신청 사유를 자세히 입력해주세요" required></textarea>
+            </div>
+
+            <button type="submit" class="submit-btn">신청하기</button>
+        </form>
+
+        <div class="admin-link">
+            <a href="admin.html">선생님 페이지로 이동 →</a>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
